@@ -169,3 +169,7 @@ namespace Example
     }
 }
 ```
+
+## License
+
+Distributed under the [Apache License, Version 2.0](LICENSE). Earlier versions retain their original licenses.

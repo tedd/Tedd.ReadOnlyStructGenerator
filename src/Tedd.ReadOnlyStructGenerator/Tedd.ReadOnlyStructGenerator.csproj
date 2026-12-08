@@ -18,13 +18,12 @@
 		<Description>Source generator for duplicating structs to a read-only copy.</Description>
 		<PackageTags>Source Generator Struct Read-Only</PackageTags>
 		<Copyright>Tedd Hansen</Copyright>
-		<PackageLicenseFile>LICENSE</PackageLicenseFile>
+		<PackageLicenseExpression>Apache-2.0</PackageLicenseExpression>
 		<PackageReadmeFile>README.md</PackageReadmeFile>
 		<PackageProjectUrl>https://github.com/tedd/Tedd.ReadOnlyStructGenerator</PackageProjectUrl>
 		<RepositoryUrl>https://github.com/tedd/Tedd.ReadOnlyStructGenerator.git</RepositoryUrl>
 		<RepositoryType>Git</RepositoryType>
-		<Version>1.0.8</Version>
-		<PackageLicenseExpression></PackageLicenseExpression>
+		<Version>1.0.9</Version>
 		<SignAssembly>false</SignAssembly>
 		<DelaySign>false</DelaySign>
 		<AssemblyOriginatorKeyFile></AssemblyOriginatorKeyFile>
